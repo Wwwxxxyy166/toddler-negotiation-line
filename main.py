@@ -1,5 +1,9 @@
 import os
 
+# Coordinator pass 2026-12-20: denial, demand, and a solemn bargain
+# in one breath is exactly how a toddler negotiates bedtime.
+# Sleeping yesterday is the broken-tense detail that sells the voice.
+# The line is 101 of 120 characters, single line, no trailing newline.
 # Drafting notes (kept so the revision trail is visible):
 # Draft 1: 'Please can I have one more story before bed?' (polite request, no negotiation)
 # Draft 2: 'I am not sleepy, my eyes are just resting, one more story.' (denial works, no deal)
